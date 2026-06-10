@@ -1,0 +1,1329 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Danish Ali – Computer Systems Engineering Student, Frontend Developer & Python Developer. Portfolio showcasing projects, skills, and career vision."
+    />
+    <meta
+      name="keywords"
+      content="Danish Ali, Frontend Developer, Python Developer, MUET, Portfolio, Web Developer Pakistan"
+    />
+    <meta
+      property="og:title"
+      content="Danish Ali – Frontend & Python Developer"
+    />
+    <meta
+      property="og:description"
+      content="Building modern, responsive web experiences while expanding expertise in Python and Data Science."
+    />
+    <title>Danish Ali — Frontend & Python Developer</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <!-- AOS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ── Loading Screen ───────────────────────────────── -->
+    <div id="loader">
+      <div class="loader-inner">
+        <div class="loader-logo">DA</div>
+        <div class="loader-bar"><div class="loader-fill"></div></div>
+      </div>
+    </div>
+
+    <!-- ── Scroll Progress ──────────────────────────────── -->
+    <div id="scroll-progress"></div>
+
+    <!-- ── Navigation ───────────────────────────────────── -->
+    <nav id="navbar" class="navbar navbar-expand-lg fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="#hero">
+          <span class="brand-logo">DA</span>
+          <span class="brand-name">Danish Ali</span>
+        </a>
+        <div class="nav-actions d-flex align-items-center gap-3 ms-auto">
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle theme"
+          >
+            <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+          </button>
+          <button
+            class="navbar-toggler"
+            type="button"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="visually-hidden">Toggle navigation</span>
+            <span class="toggler-icon"></span>
+            <span class="toggler-icon"></span>
+            <span class="toggler-icon"></span>
+          </button>
+        </div>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#experience">Experience</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#certifications">Certifications</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div class="mobile-nav-backdrop" aria-hidden="true"></div>
+
+    <!-- ── Hero ─────────────────────────────────────────── -->
+    <section id="hero">
+      <canvas id="hero-canvas"></canvas>
+      <div class="container hero-content">
+        <div class="hero-eyebrow">
+          <span class="mono">// Based in Jamshoro, Pakistan</span>
+        </div>
+        <h1 class="hero-name">
+          Danish<br /><span class="accent-text">Ali</span>
+        </h1>
+        <div class="hero-roles">
+          <span class="mono">I am a&nbsp;</span>
+          <span id="typed-text"></span>
+          <span class="typed-cursor">|</span>
+        </div>
+        <p class="hero-intro">
+          I build modern, responsive, and user-focused web experiences while
+          continuously expanding my expertise in Python and Data Science.
+          Passionate about learning, innovation, and transforming ideas into
+          practical digital solutions.
+        </p>
+        <div class="hero-ctas">
+          <a href="#projects" class="btn-primary-custom">
+            <span>View My Work</span>
+            <i class="bi bi-arrow-right"></i>
+          </a>
+          <a
+            href="Resume.pdf"
+            class="btn-secondary-custom"
+            download="Danish_Ali_Resume.pdf"
+          >
+            <i class="bi bi-download"></i>
+            <span>Download Resume</span>
+          </a>
+        </div>
+        <div class="hero-socials">
+          <a
+            href="https://github.com/devdanishshaikh"
+            target="_blank"
+            rel="noopener"
+            aria-label="GitHub"
+          >
+            <i class="bi bi-github"></i>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/danish-ali-82b627264"
+            target="_blank"
+            rel="noopener"
+            aria-label="LinkedIn"
+          >
+            <i class="bi bi-linkedin"></i>
+          </a>
+          <a
+            href="https://www.instagram.com/danish_ali11227"
+            target="_blank"
+            rel="noopener"
+            aria-label="Instagram"
+          >
+            <i class="bi bi-instagram"></i>
+          </a>
+          <a href="mailto:shaikhdani710@gmail.com" aria-label="Email">
+            <i class="bi bi-envelope-fill"></i>
+          </a>
+        </div>
+      </div>
+      <div class="hero-scroll-hint">
+        <div class="scroll-line"></div>
+        <span class="mono">scroll</span>
+      </div>
+    </section>
+
+    <!-- ── About ─────────────────────────────────────────── -->
+    <section id="about" class="section-pad">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-eyebrow mono">01 — About</span>
+          <h2 class="section-title">Who I Am</h2>
+        </div>
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5" data-aos="fade-right">
+            <div class="about-visual">
+              <div class="about-avatar">
+                <img
+                  src="profile.png"
+                  alt="Danish Ali"
+                  class="avatar-photo"
+                  decoding="async"
+                />
+                <div class="avatar-ring ring-1"></div>
+                <div class="avatar-ring ring-2"></div>
+              </div>
+              <div class="about-stats">
+                <div class="stat-card">
+                  <span class="stat-num" data-count="3">0</span
+                  ><span class="stat-num">.30</span>
+                  <span class="stat-label">CGPA</span>
+                </div>
+                <div class="stat-card">
+                  <span class="stat-num" data-count="6">0</span>
+                  <span class="stat-label">Certifications</span>
+                </div>
+                <div class="stat-card">
+                  <span class="stat-num" data-count="1">0</span>
+                  <span class="stat-label">Internship</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-7" data-aos="fade-left">
+            <div class="about-text">
+              <p class="about-lead">
+                Final-year Computer Systems Engineering student at
+                <strong>MUET Jamshoro</strong>, building at the intersection of
+                frontend craft and data-driven thinking.
+              </p>
+              <p>
+                My journey began with curiosity about how the web works. That
+                curiosity grew into hands-on expertise in HTML, CSS, JavaScript,
+                and Bootstrap — and extended into Python programming as I began
+                exploring the world of data science and automation.
+              </p>
+              <p>
+                I believe the best developers never stop learning. Every
+                project, certification, and collaboration is a stepping stone
+                toward becoming a well-rounded technologist who can bridge
+                design, engineering, and data.
+              </p>
+              <div class="education-card">
+                <div class="edu-icon">
+                  <i class="bi bi-mortarboard-fill"></i>
+                </div>
+                <div class="edu-info">
+                  <span class="edu-degree"
+                    >B.E. Computer Systems Engineering</span
+                  >
+                  <span class="edu-uni"
+                    >Mehran University of Engineering & Technology (MUET)</span
+                  >
+                  <div class="edu-meta">
+                    <span class="badge-pill">2023 – 2027</span>
+                    <span class="badge-pill accent">7th Semester</span>
+                    <span class="badge-pill">CGPA 3.30</span>
+                  </div>
+                </div>
+              </div>
+              <div class="education-card" style="margin-top: 1rem">
+                <div
+                  class="edu-icon"
+                  style="background: rgba(99, 102, 241, 0.12)"
+                >
+                  <i
+                    class="bi bi-journal-bookmark-fill"
+                    style="color: #6366f1"
+                  ></i>
+                </div>
+                <div class="edu-info">
+                  <span class="edu-degree">Intermediate — Pre-Engineering</span>
+                  <span class="edu-uni"
+                    >Ustad Bukhari Degree College, Dadu</span
+                  >
+                  <div class="edu-meta">
+                    <span class="badge-pill">2021 – 2023</span>
+                    <span class="badge-pill">72.63%</span>
+                  </div>
+                </div>
+              </div>
+              <div class="education-card" style="margin-top: 1rem">
+                <div
+                  class="edu-icon"
+                  style="background: rgba(16, 185, 129, 0.12)"
+                >
+                  <i class="bi bi-book-fill" style="color: #10b981"></i>
+                </div>
+                <div class="edu-info">
+                  <span class="edu-degree">Matriculation — Science Group</span>
+                  <span class="edu-uni"
+                    >British Model Foundation High School, Dadu</span
+                  >
+                  <div class="edu-meta">
+                    <span class="badge-pill">2021</span>
+                    <span class="badge-pill accent">88.94%</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Skills ─────────────────────────────────────────── -->
+    <section id="skills" class="section-pad alt-bg">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-eyebrow mono">02 — Skills</span>
+          <h2 class="section-title">Technical Toolkit</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-group" data-aos="fade-up" data-aos-delay="0">
+            <div class="skill-group-header">
+              <i class="bi bi-code-slash"></i>
+              <span>Frontend Development</span>
+            </div>
+            <div class="skill-tags">
+              <div class="skill-tag" data-level="90">
+                <span class="skill-icon">🌐</span> HTML5
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 90%"></div>
+                </div>
+              </div>
+              <div class="skill-tag" data-level="85">
+                <span class="skill-icon">🎨</span> CSS3
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 85%"></div>
+                </div>
+              </div>
+              <div class="skill-tag" data-level="75">
+                <span class="skill-icon">⚡</span> JavaScript
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 75%"></div>
+                </div>
+              </div>
+              <div class="skill-tag" data-level="85">
+                <span class="skill-icon">🅱️</span> Bootstrap 5
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 85%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-group" data-aos="fade-up" data-aos-delay="100">
+            <div class="skill-group-header">
+              <i class="bi bi-terminal-fill"></i>
+              <span>Programming</span>
+            </div>
+            <div class="skill-tags">
+              <div class="skill-tag" data-level="70">
+                <span class="skill-icon">🐍</span> Python
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 70%"></div>
+                </div>
+              </div>
+              <div class="skill-tag" data-level="65">
+                <span class="skill-icon">⚙️</span> C++
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 65%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-group" data-aos="fade-up" data-aos-delay="200">
+            <div class="skill-group-header">
+              <i class="bi bi-tools"></i>
+              <span>Tools & Workflow</span>
+            </div>
+            <div class="skill-tags">
+              <div class="skill-tag" data-level="80">
+                <span class="skill-icon">🔧</span> Git
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 80%"></div>
+                </div>
+              </div>
+              <div class="skill-tag" data-level="80">
+                <span class="skill-icon">🐙</span> GitHub
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 80%"></div>
+                </div>
+              </div>
+              <div class="skill-tag" data-level="90">
+                <span class="skill-icon">💻</span> VS Code
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 90%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-group" data-aos="fade-up" data-aos-delay="300">
+            <div class="skill-group-header">
+              <i class="bi bi-lightbulb-fill"></i>
+              <span>Concepts & Soft Skills</span>
+            </div>
+            <div class="skill-tags no-bar">
+              <span class="pill-tag">Responsive Design</span>
+              <span class="pill-tag">UI/UX Fundamentals</span>
+              <span class="pill-tag">Problem Solving</span>
+              <span class="pill-tag">Team Collaboration</span>
+              <span class="pill-tag">Data Science Fundamentals</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Projects ──────────────────────────────────────── -->
+    <section id="projects" class="section-pad">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-eyebrow mono">03 — Projects</span>
+          <h2 class="section-title">Featured Work</h2>
+          <p class="section-sub">
+            Building real solutions, one project at a time.
+          </p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="project-filters" data-aos="fade-up">
+          <button class="filter-btn active" data-filter="all">
+            All Projects
+          </button>
+          <button class="filter-btn" data-filter="frontend">
+            <i class="bi bi-code-slash"></i> Frontend
+          </button>
+          <button class="filter-btn" data-filter="python">
+            <i class="bi bi-filetype-py"></i> Python
+          </button>
+        </div>
+
+        <!-- Category: Frontend -->
+        <div class="projects-category" data-aos="fade-up">
+          <div class="category-label mono">
+            <i class="bi bi-code-slash"></i> Frontend Development Projects
+          </div>
+          <div class="projects-grid">
+            <!-- Featured: Student Management System -->
+            <div class="proj-item" data-cat="frontend">
+              <div class="project-card-small featured-card">
+                <div class="pcs-icon accent-feat-icon">
+                  <i class="bi bi-grid-1x2-fill"></i>
+                </div>
+                <div class="project-badge mono">⭐ Featured Project</div>
+                <div class="pcs-body">
+                  <h3 class="pcs-title">Student Management System</h3>
+                  <p class="pcs-desc">
+                    A modern, fully responsive Student Management System with a
+                    clean admin dashboard built for real-world academic
+                    environments.
+                  </p>
+                  <ul class="project-features">
+                    <li>
+                      <i class="bi bi-check-circle-fill"></i> Dashboard
+                      Analytics &amp; Insights
+                    </li>
+                    <li>
+                      <i class="bi bi-check-circle-fill"></i> Student Records
+                      Management
+                    </li>
+                    <li>
+                      <i class="bi bi-check-circle-fill"></i> Attendance
+                      Tracking System
+                    </li>
+                    <li>
+                      <i class="bi bi-check-circle-fill"></i> Search &amp;
+                      Filter Functionality
+                    </li>
+                  </ul>
+                  <div class="project-tech-row">
+                    <span class="tech-badge">HTML5</span>
+                    <span class="tech-badge">CSS3</span>
+                    <span class="tech-badge">JavaScript</span>
+                    <span class="tech-badge">Bootstrap 5</span>
+                  </div>
+                  <div class="project-links">
+                    <a
+                      href="https://github.com/devdanishshaikh"
+                      target="_blank"
+                      rel="noopener"
+                      class="btn-project"
+                      ><i class="bi bi-github"></i> GitHub</a
+                    >
+                    <a href="#" class="btn-project accent-btn"
+                      ><i class="bi bi-box-arrow-up-right"></i> Live Demo</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Personal Expense Tracker -->
+            <!-- <div class="proj-item" data-cat="frontend">
+              <div class="project-card-small">
+                <div class="pcs-icon"><i class="bi bi-wallet2"></i></div>
+                <div class="pcs-body">
+                  <h3 class="pcs-title">Personal Expense Tracker</h3>
+                  <p class="pcs-desc">
+                    Interactive finance app to monitor income, expenses and
+                    balance in real time with dynamic DOM updates.
+                  </p>
+                  <ul class="project-features">
+                    <li>
+                      <i class="bi bi-check-circle-fill"></i> Income &amp;
+                      Expense Tracking
+                    </li>
+                    <li>
+                      <i class="bi bi-check-circle-fill"></i> Real-time Balance
+                      Calculation
+                    </li>
+                    <li>
+                      <i class="bi bi-check-circle-fill"></i> Transaction
+                      History
+                    </li>
+                    <li>
+                      <i class="bi bi-check-circle-fill"></i> Responsive
+                      Interface
+                    </li>
+                  </ul>
+                  <div class="project-tech-row">
+                    <span class="tech-badge">HTML5</span>
+                    <span class="tech-badge">CSS3</span>
+                    <span class="tech-badge">JavaScript</span>
+                  </div>
+                  <div class="project-links">
+                    <a
+                      href="https://github.com/devdanishshaikh"
+                      target="_blank"
+                      rel="noopener"
+                      class="btn-project"
+                      ><i class="bi bi-github"></i> GitHub</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div> -->
+
+            <!-- Portfolio Website -->
+            <!-- <div class="proj-item" data-cat="frontend">
+              <div class="project-card-small">
+                <div class="pcs-icon accent-icon">
+                  <i class="bi bi-person-badge"></i>
+                </div>
+                <div class="pcs-body">
+                  <h3 class="pcs-title">Portfolio Website</h3>
+                  <p class="pcs-desc">
+                    This very portfolio — a modern, animated developer showcase
+                    with dark mode, constellation canvas, and fully responsive
+                    design.
+                  </p>
+                  <ul class="project-features">
+                    <li>
+                      <i class="bi bi-check-circle-fill"></i> Modern UI/UX &amp;
+                      Animations
+                    </li>
+                    <li>
+                      <i class="bi bi-check-circle-fill"></i> Dark / Light Mode
+                    </li>
+                    <li>
+                      <i class="bi bi-check-circle-fill"></i> Responsive Design
+                    </li>
+                    <li>
+                      <i class="bi bi-check-circle-fill"></i> Contact Form &amp;
+                      Professional Branding
+                    </li>
+                  </ul>
+                  <div class="project-tech-row">
+                    <span class="tech-badge">HTML5</span>
+                    <span class="tech-badge">CSS3</span>
+                    <span class="tech-badge">JavaScript</span>
+                    <span class="tech-badge">Bootstrap 5</span>
+                  </div>
+                  <div class="project-links">
+                    <a
+                      href="https://github.com/devdanishshaikh"
+                      target="_blank"
+                      rel="noopener"
+                      class="btn-project"
+                      ><i class="bi bi-github"></i> GitHub</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div> -->
+          </div>
+          <!-- /projects-grid -->
+        </div>
+        <!-- /frontend category -->
+
+        <!-- Category: Python -->
+        <div class="projects-category" data-aos="fade-up" data-aos-delay="100">
+          <div class="category-label mono">
+            <i class="bi bi-filetype-py"></i> Python Projects
+          </div>
+          <div class="projects-grid py-grid">
+            <!-- <div class="proj-item" data-cat="python">
+              <div class="project-card-small py-card">
+                <div class="pcs-icon py-icon">
+                  <i class="bi bi-mortarboard"></i>
+                </div>
+                <div class="pcs-body">
+                  <h3 class="pcs-title">Student Result Management System</h3>
+                  <p class="pcs-desc">
+                    Console-based Python app to manage student results,
+                    calculate grades, and generate reports.
+                  </p>
+                  <ul class="project-features">
+                    <li>
+                      <i class="bi bi-check-circle-fill"></i> Add &amp; Manage
+                      Student Results
+                    </li>
+                    <li>
+                      <i class="bi bi-check-circle-fill"></i> Automatic Grade
+                      Calculation
+                    </li>
+                    <li>
+                      <i class="bi bi-check-circle-fill"></i> Report Generation
+                    </li>
+                    <li>
+                      <i class="bi bi-check-circle-fill"></i> Data Management
+                    </li>
+                  </ul>
+                  <div class="project-tech-row">
+                    <span class="tech-badge py-badge">Python</span>
+                  </div>
+                </div>
+              </div>
+            </div> -->
+            <!-- 
+            <div class="proj-item" data-cat="python">
+              <div class="project-card-small py-card">
+                <div class="pcs-icon py-icon">
+                  <i class="bi bi-cash-coin"></i>
+                </div>
+                <div class="pcs-body">
+                  <h3 class="pcs-title">Expense Tracker — Python</h3>
+                  <p class="pcs-desc">
+                    Python-based personal finance tracker with data storage,
+                    income/expense recording, and balance reporting.
+                  </p>
+                  <ul class="project-features">
+                    <li>
+                      <i class="bi bi-check-circle-fill"></i> Income &amp;
+                      Expense Recording
+                    </li>
+                    <li>
+                      <i class="bi bi-check-circle-fill"></i> Balance
+                      Calculation
+                    </li>
+                    <li>
+                      <i class="bi bi-check-circle-fill"></i> Data Storage
+                    </li>
+                  </ul>
+                  <div class="project-tech-row">
+                    <span class="tech-badge py-badge">Python</span>
+                  </div>
+                </div>
+              </div>
+            </div> -->
+
+            <!-- <div class="proj-item" data-cat="python">
+              <div class="project-card-small py-card">
+                <div class="pcs-icon py-icon">
+                  <i class="bi bi-patch-question"></i>
+                </div>
+                <div class="pcs-body">
+                  <h3 class="pcs-title">Python Quiz Application</h3>
+                  <p class="pcs-desc">
+                    Interactive console quiz app with multiple-choice questions,
+                    score tracking, and result generation.
+                  </p>
+                  <ul class="project-features">
+                    <li>
+                      <i class="bi bi-check-circle-fill"></i> Multiple Choice
+                      Questions
+                    </li>
+                    <li>
+                      <i class="bi bi-check-circle-fill"></i> Score Calculation
+                    </li>
+                    <li>
+                      <i class="bi bi-check-circle-fill"></i> Result Generation
+                    </li>
+                    <li>
+                      <i class="bi bi-check-circle-fill"></i> Interactive
+                      Console Interface
+                    </li>
+                  </ul>
+                  <div class="project-tech-row">
+                    <span class="tech-badge py-badge">Python</span>
+                  </div>
+                </div>
+              </div>
+            </div> -->
+          </div>
+          <!-- /py-grid -->
+        </div>
+        <!-- /python category -->
+      </div>
+    </section>
+
+    <!-- ── Experience ─────────────────────────────────────── -->
+    <section id="experience" class="section-pad alt-bg">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-eyebrow mono">04 — Experience</span>
+          <h2 class="section-title">Professional Journey</h2>
+        </div>
+
+        <!-- Stats Row -->
+        <div class="stats-row" data-aos="fade-up" data-aos-delay="50">
+          <div class="stat-highlight-card">
+            <div class="shc-icon"><i class="bi bi-briefcase-fill"></i></div>
+            <div class="shc-body">
+              <span class="shc-num" data-count="1">0</span>
+              <span class="shc-label">Internship</span>
+            </div>
+          </div>
+          <div class="stat-highlight-card">
+            <div class="shc-icon"><i class="bi bi-award-fill"></i></div>
+            <div class="shc-body">
+              <span class="shc-num" data-count="6">0</span>
+              <span class="shc-label">Certifications</span>
+            </div>
+          </div>
+          <div class="stat-highlight-card">
+            <div class="shc-icon"><i class="bi bi-folder2-open"></i></div>
+            <div class="shc-body">
+              <span class="shc-num" data-count="6">0</span>
+              <span class="shc-label">Projects</span>
+            </div>
+          </div>
+          <div class="stat-highlight-card">
+            <div class="shc-icon"><i class="bi bi-code-slash"></i></div>
+            <div class="shc-body">
+              <span class="shc-num" data-count="8">0</span>
+              <span class="shc-label">Technologies</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">Frontend Developer Intern</h3>
+                  <span class="timeline-company"
+                    >Technologia Solutions LLC</span
+                  >
+                </div>
+                <div class="timeline-meta">
+                  <span class="badge-pill accent">Feb 2026</span>
+                  <span class="badge-pill">Wyoming, USA 🇺🇸</span>
+                </div>
+              </div>
+              <p class="timeline-type mono">
+                Product Development Internship · Remote
+              </p>
+              <ul class="timeline-list">
+                <li>
+                  Built responsive interfaces contributing to live product
+                  features
+                </li>
+                <li>Collaborated within a cross-functional development team</li>
+                <li>Participated in complete product development cycles</li>
+                <li>
+                  Enhanced frontend implementation skills in a professional
+                  environment
+                </li>
+              </ul>
+              <!-- Internship Certificate -->
+              <div
+                class="timeline-cert"
+                onclick="
+                  openLightbox(
+                    'cert_internship.jpeg',
+                    'Internship Certificate — Technologia Solutions LLC',
+                  )
+                "
+              >
+                <img
+                  src="cert_internship.jpeg"
+                  alt="Internship Certificate"
+                  class="timeline-cert-img"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="timeline-cert-overlay">
+                  <i class="bi bi-zoom-in"></i>
+                  <span>View Certificate</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+            <div class="timeline-dot volunteer"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">Volunteer</h3>
+                  <span class="timeline-company">IBA Testing Services</span>
+                </div>
+                <div class="timeline-meta">
+                  <span class="badge-pill">Volunteer</span>
+                  <span class="badge-pill">Pakistan 🇵🇰</span>
+                </div>
+              </div>
+              <p class="timeline-type mono">
+                Examination &amp; Operations Support
+              </p>
+              <ul class="timeline-list">
+                <li>Assisted with examination activity coordination</li>
+                <li>Supported operational processes and logistics</li>
+                <li>Contributed to smooth organizational workflows</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Certifications ─────────────────────────────────── -->
+    <section id="certifications" class="section-pad">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-eyebrow mono">05 — Certifications</span>
+          <h2 class="section-title">Credentials</h2>
+          <p class="section-sub">Click any certificate to view full size.</p>
+        </div>
+        <div class="row g-4">
+          <!-- Python - DataCamp -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+            <div
+              class="cert-card cert-img-card"
+              onclick="
+                openLightbox(
+                  'cert_python.png',
+                  'Introduction to Python — DataCamp',
+                )
+              "
+            >
+              <div class="cert-thumb-wrap">
+                <img
+                  src="cert_python.png"
+                  alt="Introduction to Python Certificate"
+                  class="cert-thumb"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="cert-thumb-overlay">
+                  <i class="bi bi-zoom-in"></i>
+                </div>
+              </div>
+              <div class="cert-info">
+                <span class="cert-org">DataCamp</span>
+                <h4 class="cert-title">Introduction to Python</h4>
+                <span class="cert-date mono">April 09, 2026 · #47,174,943</span>
+              </div>
+              <div class="cert-footer">
+                <span class="cert-badge verified"
+                  ><i class="bi bi-patch-check-fill"></i> Verified</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- HTML - KnowledgeGate -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
+            <div
+              class="cert-card cert-img-card"
+              onclick="
+                openLightbox('cert_html.png', 'Complete HTML — KnowledgeGate')
+              "
+            >
+              <div class="cert-thumb-wrap">
+                <img
+                  src="cert_html.png"
+                  alt="Complete HTML Certificate"
+                  class="cert-thumb"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="cert-thumb-overlay">
+                  <i class="bi bi-zoom-in"></i>
+                </div>
+              </div>
+              <div class="cert-info">
+                <span class="cert-org">KnowledgeGate</span>
+                <h4 class="cert-title">Complete HTML</h4>
+                <span class="cert-date mono">Score: 96% · Dec 27, 2025</span>
+              </div>
+              <div class="cert-footer">
+                <a
+                  href="https://www.knowledgegate.ai/certificate/2147A907"
+                  target="_blank"
+                  rel="noopener"
+                  class="cert-verify"
+                  onclick="event.stopPropagation()"
+                >
+                  <i class="bi bi-box-arrow-up-right"></i> Verify
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- CSS - KnowledgeGate -->
+          <div
+            class="col-md-6 col-lg-4"
+            data-aos="fade-up"
+            data-aos-delay="160"
+          >
+            <div
+              class="cert-card cert-img-card"
+              onclick="
+                openLightbox('cert_css.png', 'Complete CSS — KnowledgeGate')
+              "
+            >
+              <div class="cert-thumb-wrap">
+                <img
+                  src="cert_css.png"
+                  alt="Complete CSS Certificate"
+                  class="cert-thumb"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="cert-thumb-overlay">
+                  <i class="bi bi-zoom-in"></i>
+                </div>
+              </div>
+              <div class="cert-info">
+                <span class="cert-org">KnowledgeGate</span>
+                <h4 class="cert-title">Complete CSS</h4>
+                <span class="cert-date mono">Score: 92% · Dec 27, 2025</span>
+              </div>
+              <div class="cert-footer">
+                <a
+                  href="https://www.knowledgegate.ai/certificate/AEE5224C"
+                  target="_blank"
+                  rel="noopener"
+                  class="cert-verify"
+                  onclick="event.stopPropagation()"
+                >
+                  <i class="bi bi-box-arrow-up-right"></i> Verify
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- JavaScript - GreatStack -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+            <div
+              class="cert-card cert-img-card"
+              onclick="
+                openLightbox(
+                  'cert_js.png',
+                  'JavaScript Fundamentals — GreatStack',
+                )
+              "
+            >
+              <div class="cert-thumb-wrap">
+                <img
+                  src="cert_js.png"
+                  alt="JavaScript Fundamentals Certificate"
+                  class="cert-thumb"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="cert-thumb-overlay">
+                  <i class="bi bi-zoom-in"></i>
+                </div>
+              </div>
+              <div class="cert-info">
+                <span class="cert-org">GreatStack</span>
+                <h4 class="cert-title">JavaScript Fundamentals</h4>
+                <span class="cert-date mono">Dec 21, 2025</span>
+              </div>
+              <div class="cert-footer">
+                <a
+                  href="https://quiz.greatstack.dev/validate/jsbsieKmiNnwpZaQhOR0GivT6twy07G2"
+                  target="_blank"
+                  rel="noopener"
+                  class="cert-verify"
+                  onclick="event.stopPropagation()"
+                >
+                  <i class="bi bi-box-arrow-up-right"></i> Verify
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI - D3 -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
+            <div
+              class="cert-card cert-img-card"
+              onclick="
+                openLightbox(
+                  'cert_ai.png',
+                  'Artificial Intelligence Training — D3',
+                )
+              "
+            >
+              <div class="cert-thumb-wrap">
+                <img
+                  src="cert_ai.png"
+                  alt="Artificial Intelligence Certificate"
+                  class="cert-thumb"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="cert-thumb-overlay">
+                  <i class="bi bi-zoom-in"></i>
+                </div>
+              </div>
+              <div class="cert-info">
+                <span class="cert-org">Digital Dream Dynamo (D3)</span>
+                <h4 class="cert-title">Artificial Intelligence Training</h4>
+                <span class="cert-date mono"
+                  >Apr 05–20, 2025 · 15-Day Program</span
+                >
+              </div>
+              <div class="cert-footer">
+                <span class="cert-badge"
+                  ><i class="bi bi-award-fill"></i> Completed</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Web Dev - PITP MUET (Pending) -->
+          <div
+            class="col-md-6 col-lg-4"
+            data-aos="fade-up"
+            data-aos-delay="160"
+          >
+            <div class="cert-card cert-pending-card">
+              <div class="cert-thumb-wrap cert-thumb-placeholder">
+                <div class="cert-placeholder-inner">
+                  <i class="bi bi-hourglass-split"></i>
+                  <span class="mono">Coming Soon</span>
+                </div>
+              </div>
+              <div class="cert-info">
+                <span class="cert-org">PITP MUET</span>
+                <h4 class="cert-title">Web Development Training</h4>
+                <span class="cert-date mono">Program Completed</span>
+              </div>
+              <div class="cert-footer">
+                <span class="cert-badge pending"
+                  ><i class="bi bi-hourglass-split"></i> Certificate
+                  Pending</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Lightbox Modal ─────────────────────────────────── -->
+    <div id="lightbox" onclick="closeLightbox()">
+      <div class="lb-inner" onclick="event.stopPropagation()">
+        <button class="lb-close" onclick="closeLightbox()" aria-label="Close">
+          <i class="bi bi-x-lg"></i>
+        </button>
+        <img id="lb-img" src="" alt="" />
+        <p id="lb-caption" class="mono"></p>
+      </div>
+    </div>
+
+    <!-- ── Career Vision ─────────────────────────────────── -->
+    <section id="vision" class="section-pad alt-bg">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-eyebrow mono">06 — Vision</span>
+          <h2 class="section-title">Where I'm Heading</h2>
+        </div>
+        <div class="vision-track" data-aos="fade-up" data-aos-delay="100">
+          <div class="vision-node active">
+            <div class="vnode-icon"><i class="bi bi-code-slash"></i></div>
+            <h4>Frontend Development</h4>
+            <p>
+              Current primary focus — building polished, performant user
+              interfaces
+            </p>
+            <span class="vnode-status mono">Now</span>
+          </div>
+          <div class="vision-connector"></div>
+          <div class="vision-node growing">
+            <div class="vnode-icon"><i class="bi bi-filetype-py"></i></div>
+            <h4>Python Development</h4>
+            <p>Expanding expertise in Python programming and scripting</p>
+            <span class="vnode-status mono">Growing</span>
+          </div>
+          <div class="vision-connector"></div>
+          <div class="vision-node future">
+            <div class="vnode-icon">
+              <i class="bi bi-bar-chart-line-fill"></i>
+            </div>
+            <h4>Data Science</h4>
+            <p>
+              Long-term goal — data-driven applications and analytical systems
+            </p>
+            <span class="vnode-status mono">Future</span>
+          </div>
+        </div>
+        <div class="vision-mission" data-aos="fade-up" data-aos-delay="200">
+          <i class="bi bi-quote"></i>
+          <p>
+            To build impactful digital solutions while continuously expanding
+            technical expertise in web development, Python programming, and data
+            science.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Contact ───────────────────────────────────────── -->
+    <section id="contact" class="section-pad">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-eyebrow mono">07 — Contact</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-sub">
+            Open to internships, collaborations, and new opportunities.
+          </p>
+        </div>
+        <div class="row g-5">
+          <div class="col-lg-5" data-aos="fade-right">
+            <div class="contact-info-list">
+              <div
+                class="contact-info-item"
+                id="emailCopy"
+                title="Click to copy"
+              >
+                <div class="ci-icon"><i class="bi bi-envelope-fill"></i></div>
+                <div class="ci-text">
+                  <span class="ci-label mono">Email</span>
+                  <span class="ci-value">shaikhdani710@gmail.com</span>
+                </div>
+                <button class="ci-copy" aria-label="Copy email">
+                  <i class="bi bi-copy"></i>
+                </button>
+              </div>
+              <div class="contact-info-item">
+                <div class="ci-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                <div class="ci-text">
+                  <span class="ci-label mono">Location</span>
+                  <span class="ci-value">Jamshoro, Sindh, Pakistan</span>
+                </div>
+              </div>
+              <a
+                href="https://github.com/devdanishshaikh"
+                target="_blank"
+                rel="noopener"
+                class="contact-info-item link-item"
+              >
+                <div class="ci-icon"><i class="bi bi-github"></i></div>
+                <div class="ci-text">
+                  <span class="ci-label mono">GitHub</span>
+                  <span class="ci-value">devdanishshaikh</span>
+                </div>
+                <i class="bi bi-arrow-up-right ci-arrow"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/danish-ali-82b627264"
+                target="_blank"
+                rel="noopener"
+                class="contact-info-item link-item"
+              >
+                <div class="ci-icon linkedin">
+                  <i class="bi bi-linkedin"></i>
+                </div>
+                <div class="ci-text">
+                  <span class="ci-label mono">LinkedIn</span>
+                  <span class="ci-value">danish-ali-82b627264</span>
+                </div>
+                <i class="bi bi-arrow-up-right ci-arrow"></i>
+              </a>
+              <a
+                href="https://www.instagram.com/danish_ali11227"
+                target="_blank"
+                rel="noopener"
+                class="contact-info-item link-item"
+              >
+                <div class="ci-icon insta"><i class="bi bi-instagram"></i></div>
+                <div class="ci-text">
+                  <span class="ci-label mono">Instagram</span>
+                  <span class="ci-value">danish_ali11227</span>
+                </div>
+                <i class="bi bi-arrow-up-right ci-arrow"></i>
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-7" data-aos="fade-left">
+            <form
+              class="contact-form"
+              id="contactForm"
+              action="https://formsubmit.co/shaikhdani710@gmail.com"
+              method="POST"
+            >
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="hidden" name="_template" value="table" />
+              <input
+                type="hidden"
+                name="_subject"
+                value="New Portfolio Message from Danish Ali's Site"
+              />
+              <div class="row g-3">
+                <div class="col-sm-6">
+                  <div class="form-group-custom">
+                    <input
+                      type="text"
+                      class="form-input"
+                      id="fname"
+                      name="name"
+                      placeholder=" "
+                      required
+                    />
+                    <label for="fname">Your Name</label>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="form-group-custom">
+                    <input
+                      type="email"
+                      class="form-input"
+                      id="femail"
+                      name="email"
+                      placeholder=" "
+                      required
+                    />
+                    <label for="femail">Email Address</label>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="form-group-custom">
+                    <input
+                      type="text"
+                      class="form-input"
+                      id="fsubject"
+                      name="subject"
+                      placeholder=" "
+                      required
+                    />
+                    <label for="fsubject">Subject</label>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="form-group-custom">
+                    <textarea
+                      class="form-input"
+                      id="fmessage"
+                      name="message"
+                      rows="5"
+                      placeholder=" "
+                      required
+                    ></textarea>
+                    <label for="fmessage">Message</label>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <button
+                    type="submit"
+                    class="btn-primary-custom w-100"
+                    id="formSubmitBtn"
+                  >
+                    <span>Send Message</span>
+                    <i class="bi bi-send-fill"></i>
+                  </button>
+                </div>
+                <div class="col-12" id="formStatus" style="display: none"></div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Footer ─────────────────────────────────────────── -->
+    <footer>
+      <div class="container">
+        <div class="footer-inner">
+          <span class="footer-brand mono">Danish Ali · 2025</span>
+          <span class="footer-copy"
+            >Designed &amp; built with precision in Jamshoro, Pakistan</span
+          >
+          <div class="footer-socials">
+            <a
+              href="https://github.com/devdanishshaikh"
+              target="_blank"
+              rel="noopener"
+              aria-label="GitHub"
+              ><i class="bi bi-github"></i
+            ></a>
+            <a
+              href="https://www.linkedin.com/in/danish-ali-82b627264"
+              target="_blank"
+              rel="noopener"
+              aria-label="LinkedIn"
+              ><i class="bi bi-linkedin"></i
+            ></a>
+            <a href="mailto:shaikhdani710@gmail.com" aria-label="Email"
+              ><i class="bi bi-envelope-fill"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ── Back to Top ────────────────────────────────────── -->
+    <button id="backToTop" aria-label="Back to top">
+      <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Toast -->
+    <div id="toast" class="toast-msg mono"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
